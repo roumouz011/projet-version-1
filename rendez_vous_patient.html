@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Rendez-vous</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <span>Gestion RDVs Médicaux</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        
+    </nav>
+</header>
+
+<section class="medecins">
+
+<h2>Choisir un Médecin</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="doc1.png">
+<h3>Dr Ahmed Ben Ali</h3>
+<p>Cardiologue</p>
+<button onclick="selectDoctor('Ahmed Ben Ali')">Choisir</button>
+</div>
+
+<div class="card">
+<img src="doc2.png">
+<h3>Dr Leila Maktouf</h3>
+<p>Dermatologue</p>
+<button onclick="selectDoctor('Leila Maktouf')">Choisir</button>
+</div>
+
+<div class="card">
+<img src="doc3.png">
+<h3>Dr Samia Trabelsi</h3>
+<p>Généraliste</p>
+<button onclick="selectDoctor('Samia Trabelsi')">Choisir</button>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="date">
+
+<h2>Choisir la Date & Heure</h2>
+
+<input type="date" id="date">
+
+<div class="time">
+
+<button onclick="selectTime('10:00')">10:00</button>
+<button onclick="selectTime('10:30')">10:30</button>
+<button onclick="selectTime('11:00')">11:00</button>
+<button onclick="selectTime('11:30')">11:30</button>
+
+</div>
+
+</section>
+
+
+<section class="form">
+
+<h2>Informations du Patient</h2>
+
+<form action="rendezvous.php" method="POST">
+
+<input type="hidden" name="medecin" id="medecin">
+<input type="hidden" name="heure" id="heure">
+
+<input type="text" name="nom" placeholder="Nom complet" required>
+
+<input type="text" name="telephone" placeholder="Téléphone" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<textarea name="symptomes" placeholder="Symptômes / remarques"></textarea>
+
+<button type="submit">Valider</button>
+
+</form>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

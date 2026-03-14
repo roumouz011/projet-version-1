@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+header{
+display:flex;
+justify-content:space-between;
+background:#0a66c2;
+color:white;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.medecins{
+padding:30px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px #ccc;
+text-align:center;
+width:250px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card button{
+background:#0a66c2;
+color:white;
+border:none;
+padding:8px;
+margin-top:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.date{
+padding:30px;
+}
+
+.time button{
+margin:5px;
+padding:10px;
+border:none;
+background:#ddd;
+border-radius:5px;
+cursor:pointer;
+}
+
+.form{
+padding:30px;
+}
+
+.form input,
+.form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.form button{
+background:green;
+color:white;
+border:none;
+padding:12px;
+width:200px;
+border-radius:6px;
+}

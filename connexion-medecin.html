@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Connexion Patient</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f8fb;
+}
+
+.box{
+width:350px;
+margin:80px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+margin-top:20px;
+background:#5fa82e;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Connexion Medcien</h2>
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="password" id="password" placeholder="Mot de passe">
+
+<a href="forgotPasswordM.html">Mot de passe oublié ?</a>
+
+<button onclick="connexion()">Connexion</button>
+
+<p id="msg"></p>
+<a href="index.html">Retour</a>
+
+</div>
+
+<script>
+
+function connexion(){
+
+let email=document.getElementById("email").value;
+let password=document.getElementById("password").value;
+
+/* compte exemple */
+
+if(email=="medcin@gmail.com" && password=="1234"){
+
+window.location.href="gestion_rendez_vous_medecin.html";
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Email ou mot de passe incorrect";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

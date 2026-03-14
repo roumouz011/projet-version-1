@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription Médecin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Gestion RDVs Médicaux</div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="#">Médecins</a>
+        <a href="connexion-medecin.html">Connexion</a>
+
+    </nav>
+</header>
+
+<section class="inscription-section">
+    <div class="form-box">
+        <h1>Inscription Médecin</h1>
+        <p>Inscrivez-vous pour créer un compte médecin</p>
+
+        <form onsubmit="return inscriptionMedecin()">
+
+            <label>Nom Complet</label>
+            <input type="text" id="nom" placeholder="Nom complet" required>
+
+            <label>Email professionnel</label>
+            <input type="email" id="email" placeholder="Email professionnel" required>
+
+            <label>Numéro de téléphone</label>
+            <input type="text" id="tel" placeholder="Numéro de téléphone" required>
+            
+            <label>Adresse</label>
+            <input type="text" id="add" placeholder="adresse" required>
+
+            <label>Mot de passe</label>
+            <input type="password" id="mdp" placeholder="Mot de passe" required>
+
+            <label>Confirmer le mot de passe</label>
+            <input type="password" id="cmdp" placeholder="Confirmer le mot de passe" required>
+
+            <label>Spécialité médicale</label>
+            <select id="specialite" required>
+                <option value="">Choisir spécialité</option>
+                <option>Généraliste</option>
+                <option>Cardiologue</option>
+                <option>Dentiste</option>
+                <option>Dermatologue</option>
+            </select>
+
+            <label>Années d’expérience</label>
+            <input type="number" id="experience" placeholder="Années d’expérience">
+
+            <label>Numéro d’identification professionnelle</label>
+            <input type="text" id="identifiant" placeholder="N° Ordre, RPPS..." required>
+            
+            <button type="submit" class="btn-green">S’inscrire</button>
+
+            <p class="login-link">
+                Vous avez déjà un compte médecin ?
+                <a href="connexion-medecin.html">Connexion</a>
+            </p>
+        </form>
+    </div>
+    <div class="image-box">
+        <img src="imgm.jpg" alt="Médecin">
+    </div>
+</section>
+<footer>
+    <p>@2026-RDVs Médicaux</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

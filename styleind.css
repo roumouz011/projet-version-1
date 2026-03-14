@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.logo i {
+    margin-right: 8px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.btn-nav {
+    background: #2563eb;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+.container {
+    display: flex;
+    height: 90vh;
+}
+
+.card {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 40px;
+    color: #fff;
+}
+
+.doctors {
+    background: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5') no-repeat center/cover;
+}
+
+.patients{
+    background: url('https://images.unsplash.com/photo-1607746882042-944635dfe10e') no-repeat center/cover;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.55);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.overlay h1 {
+    margin: 15px 0;
+    font-size: 28px;
+}
+
+.overlay ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.overlay ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.overlay ul i {
+    color: #22c55e;
+    margin-right: 8px;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+.btn-green {
+    background: #22c55e;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 15px;
+    width: 90%;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 90%;
+    
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #e5e7eb;
+    font-size: 14px;
+}
+
+footer .links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #2563eb;
+}
+h2{
+    text-align: center;
+}
